@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hook Rate — TikTok Ads for Dropshipping</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark">▶</span>
+      <span class="logo-text">Hook Rate</span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#posts">Posts</a>
+      <a href="#topics">Topics</a>
+      <a href="#subscribe">Subscribe</a>
+      <a href="#footer">About</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">TikTok ads for dropshipping stores</p>
+        <h1 class="glitch" data-text="Stop the scroll or don't run the ad.">Stop the scroll<br>or don't run<br>the ad.</h1>
+        <p class="hero-sub">You've got about three seconds before a thumb decides your ad's fate. We break down real hooks, real Spark Ads results, and the metrics in Ads Manager that actually predict a winner.</p>
+        <div class="hero-actions">
+          <a href="#posts" class="btn btn-primary">Read the posts</a>
+          <a href="#subscribe" class="btn btn-ghost">Get weekly hooks</a>
+        </div>
+      </div>
+
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="video-card">
+          <div class="video-thumb">
+            <span class="play-icon">▶</span>
+            <span class="video-badge">SPARK AD</span>
+          </div>
+          <div class="video-info">
+            <p class="video-hook">"POV: you didn't know you needed this until now 👀"</p>
+            <div class="video-stats">
+              <span><strong>428K</strong> views</span>
+              <span><strong>3.9%</strong> CTR</span>
+              <span><strong>0:03</strong> hook</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="filter-bar" id="topics">
+    <div class="wrap">
+      <p class="filter-label">Filter by topic</p>
+      <div class="filters" id="filters">
+        <button class="filter-chip is-active" data-filter="all">All Posts</button>
+        <button class="filter-chip" data-filter="hooks">Hooks</button>
+        <button class="filter-chip" data-filter="creative">Creative</button>
+        <button class="filter-chip" data-filter="formats">Formats</button>
+        <button class="filter-chip" data-filter="metrics">Metrics</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="posts" id="posts">
+    <div class="wrap">
+      <div class="posts-grid" id="postsGrid">
+
+        <article class="post-card" data-category="hooks">
+          <div class="post-tag tag-hooks">Hooks</div>
+          <h3>The 3-Second Hook Rule for TikTok Ads</h3>
+          <p>If the first frame doesn't create a question in someone's head, the algorithm never gets the chance to show it to more people.</p>
+          <div class="post-meta"><span>5 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="creative">
+          <div class="post-tag tag-creative">Creative</div>
+          <h3>UGC vs. Studio Ads: What Actually Converts</h3>
+          <p>Polished product shots build trust on a landing page. On the For You feed, they mostly get scrolled past. Here's why.</p>
+          <div class="post-meta"><span>6 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="formats">
+          <div class="post-tag tag-formats">Formats</div>
+          <h3>Spark Ads vs. Non-Spark: Which Format Wins</h3>
+          <p>Boosting an organic post keeps its comments and social proof. A cold ad account starts from zero. The tradeoffs, explained.</p>
+          <div class="post-meta"><span>7 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="formats">
+          <div class="post-tag tag-formats">Formats</div>
+          <h3>TikTok Shop vs. Landing Page for Dropshippers</h3>
+          <p>In-app checkout removes friction but caps your margin and data. A full comparison for stores deciding where to send traffic.</p>
+          <div class="post-meta"><span>8 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="metrics">
+          <div class="post-tag tag-metrics">Metrics</div>
+          <h3>Why Your Winning Ad Died After Day Four</h3>
+          <p>Audience saturation moves faster on TikTok than any other platform. The frequency and CPM signals that tell you it's time to refresh.</p>
+          <div class="post-meta"><span>6 min read</span></div>
+        </article>
+
+        <article class="post-card" data-category="metrics">
+          <div class="post-tag tag-metrics">Metrics</div>
+          <h3>Reading TikTok Ads Manager Metrics That Matter</h3>
+          <p>2-second video views look great and mean almost nothing. Here's the handful of numbers worth actually watching.</p>
+          <div class="post-meta"><span>7 min read</span></div>
+        </article>
+
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No posts filed under that topic yet — check back soon.</p>
+    </div>
+  </section>
+
+  <section class="subscribe" id="subscribe">
+    <div class="wrap subscribe-form">
+      <div class="form-head">
+        <span class="form-title">Weekly Hooks Drop</span>
+        <span class="form-sub">Five real hooks that worked last week, sent every Monday.</span>
+      </div>
+      <form id="newsletterForm" novalidate>
+        <label for="emailInput">Your email</label>
+        <div class="form-row">
+          <input type="email" id="emailInput" name="email" placeholder="you@yourbrand.com" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap footer-inner">
+    <div class="logo footer-logo">
+      <span class="logo-mark">▶</span>
+      <span class="logo-text">Hook Rate</span>
+    </div>
+    <p class="footer-note">Real ad breakdowns, real numbers. No "this one hook made me $50k" thumbnails.</p>
+    <p class="footer-copy">© 2026 Hook Rate. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
